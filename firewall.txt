@@ -1,0 +1,8 @@
+1.sudo ufw deny 23/tcp This command is used for blocking inbound traffic on port 23(telnet)
+2.to test the conncetion we can use the command "telnet localhost 23" and if the port is blocked successfully then the connection will fail and will not be established.
+3.To allow the ssh port we need to use the command "sudo ufw allow 22/tcp" 
+
+Summary:
+A firewall filters network traffic based on a set of rules. These rules decide whether to allow or block incoming and outgoing packets based on Protocol (TCP/UDP/ICMP),Port number, Source/Destination IP, Direction (inbound or outbound) etc..
+
+Packets matching an allow rule are permitted and those matching a deny/drop rule are blocked before reaching the application or service.
